@@ -82,7 +82,9 @@ For OpenClaw, use the built-in Skill Creator actually loaded by the target OpenC
 - For Operational and Top Level work, read [the packaging rules](references/packaging.md), build the approved package, install it on one test agent first, and verify discovery and a real task.
 - Commit the authoritative files to GitHub before wider installation.
 - Obtain the required approval, then install that exact GitHub version across the approved targets.
-- Verify the installed files match the approved commit and record the results in GitHub and Notion.
+- Before installation, enumerate the approved targets, including the operator's own desktop or Codex skill folder when it is in scope. Mark each target as update, install, already current, excluded with reason, or blocked. Do not assume a VPS fleet includes the operator; do not expand authorization to add an excluded target.
+- Replace complete approved packages, including required references, scripts, assets and metadata. Check for local changes and keep a recoverable prior copy before replacement; never leave old references beside a new entrypoint.
+- Verify every in-scope target against the approved source commit and all package-file checksums. Record target, platform, actual installation path, source commit, verification result and any unresolved gap in the existing work record. Distinguish installed files, native discovery and task behavior; none proves the other. For Codex additions, report availability on the next turn and do not claim fresh-session discovery before it is observed.
 
 ## Stop and Escalate
 
