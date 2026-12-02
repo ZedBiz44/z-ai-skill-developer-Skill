@@ -35,11 +35,13 @@ Keep the repository README, research notes, activity logs, change records, and o
 
 ## Install and Verify
 
-- Record the source commit and package checksum.
-- Install on one test agent first.
-- Verify discovery and one representative task.
-- Obtain the required approval before wider installation.
-- Install the exact tested package on the remaining approved targets.
-- Confirm every installed copy matches the approved GitHub commit or package checksum.
+- List the approved target agents and actual skill folders before installation. Include the operator's desktop or Codex copy only when authorized; label exclusions and blocked targets explicitly.
+- Record each target's action: update, install, already current, excluded with reason, or blocked. Check local changes and preserve a recoverable prior copy.
+- Record the approved source commit and package checksum. Replace the complete declared package, including its references and other runtime resources.
+- Install on one test agent first and verify native discovery and a representative task appropriate to the change.
+- Apply the user's existing approval to the agreed targets; obtain approval for any additional installation scope.
+- Install the exact tested package on the remaining approved targets. Read back every installed file and compare all package-file checksums with the approved source.
+- Keep a per-target receipt in the existing work record: agent, platform, actual path, action, source commit, checksum result, discovery/task checks and unresolved limits.
+- Report installation, discovery and behavior separately. In Codex, new skills become available on the next turn; installation on disk is not proof that a new skill was discovered in the current turn.
 
 For Top Level Skills, also verify the documented rollback method before wider installation.
