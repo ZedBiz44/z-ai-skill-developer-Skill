@@ -18,6 +18,8 @@ Do not use it to complete a one-time business task, install an unchanged finishe
 - `references/`, `assets/`, and `scripts/` hold resources the Skill needs.
 - `package-resources.txt` lists the folders deliberately included in a deployable package.
 
+Operational SOP: [Z-AI-Skill-Developer-Skill-SOP](https://app.notion.com/p/3c5a3e33d58180f682fbf10daeca1ce9).
+
 Do not keep a competing executable copy of `SKILL.md` in Notion.
 
 ## Validate and Build
